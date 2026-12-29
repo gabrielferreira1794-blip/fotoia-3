@@ -81,13 +81,13 @@ function CameraModal({ slot, onCaptura, onFechar }) {
             {!pronto && !erro && (
               <div style={{ position: 'absolute', inset: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 12 }}>
                 <span className="spinner spinner-gold" />
-                <span style={{ fontSize: 13, color: '#666' }}>Inicializando câmera...</span>
+                <span style={{ fontSize: 13, color: '#a09c96' }}>Inicializando câmera...</span>
               </div>
             )}
             {erro && (
               <div style={{ position: 'absolute', inset: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 12, padding: 24, textAlign: 'center' }}>
                 <Camera size={32} color="#444" />
-                <p style={{ fontSize: 14, color: '#666', lineHeight: 1.6 }}>{erro}</p>
+                <p style={{ fontSize: 14, color: '#a09c96', lineHeight: 1.6 }}>{erro}</p>
               </div>
             )}
             {/* Guia de posicionamento */}
@@ -111,7 +111,7 @@ function CameraModal({ slot, onCaptura, onFechar }) {
             >
               <Circle size={24} color={pronto ? '#0d0d0d' : '#555'} fill={pronto ? '#0d0d0d' : 'transparent'} />
             </button>
-            <p style={{ fontSize: 12, color: '#444', textAlign: 'center' }}>Posicione seu rosto dentro do guia e clique para capturar</p>
+            <p style={{ fontSize: 12, color: '#a09c96', textAlign: 'center' }}>Posicione seu rosto dentro do guia e clique para capturar</p>
           </div>
         </motion.div>
       </motion.div>
@@ -246,9 +246,9 @@ export default function Home() {
           FotoIA <span style={{ opacity: 0.4, fontSize: 14 }}>✦</span>
         </div>
         <div style={{ display: 'flex', alignItems: 'center', gap: 20 }}>
-          <a href="#como-funciona" style={{ fontSize: 14, color: '#666', textDecoration: 'none', fontFamily: 'Inter, sans-serif', transition: 'color .2s' }}
+          <a href="#como-funciona" className="nav-link" style={{ fontSize: 14, color: '#a09c96', textDecoration: 'none', fontFamily: 'Inter, sans-serif', transition: 'color .2s' }}
             onMouseEnter={e => e.target.style.color = '#f5f5f5'}
-            onMouseLeave={e => e.target.style.color = '#666'}
+            onMouseLeave={e => e.target.style.color = '#a09c96'}
           >
             Como funciona
           </a>
@@ -278,7 +278,7 @@ export default function Home() {
                 Powered by Flux.1 · Modelo mais avançado do mercado
               </motion.div>
 
-              <motion.h1 variants={fadeUp} style={{ fontSize: 'clamp(42px, 7vw, 80px)', fontWeight: 800, lineHeight: 1.05, letterSpacing: '-0.03em', marginBottom: 24, fontFamily: 'Sora, sans-serif' }}>
+              <motion.h1 variants={fadeUp} style={{ fontSize: 'clamp(34px, 7vw, 80px)', fontWeight: 800, lineHeight: 1.05, letterSpacing: '-0.03em', marginBottom: 24, fontFamily: 'Sora, sans-serif' }}>
                 Sua foto profissional<br />
                 <span style={{ background: 'linear-gradient(135deg, #d4a843 0%, #f5cc68 60%, #c9973a 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text' }}>
                   gerada por IA
@@ -286,7 +286,7 @@ export default function Home() {
                 em minutos
               </motion.h1>
 
-              <motion.p variants={fadeUp} style={{ fontSize: 18, color: '#777', lineHeight: 1.75, marginBottom: 36 }}>
+              <motion.p variants={fadeUp} style={{ fontSize: 18, color: '#a09c96', lineHeight: 1.75, marginBottom: 36 }}>
                 Envie 3 fotos do seu rosto e receba <strong style={{ color: '#e8e4de', fontWeight: 600 }}>1 foto grátis</strong> agora.<br />
                 Gostou? Desbloqueie as outras 9 por <strong style={{ color: '#e8e4de', fontWeight: 600 }}>R$ 49,90 via PIX</strong>.
               </motion.p>
@@ -303,7 +303,7 @@ export default function Home() {
                 <a href="#gerar" className="btn btn-gold" style={{ padding: '18px 44px', fontSize: 16 }}>
                   Gerar minha foto grátis <ArrowDown size={16} />
                 </a>
-                <p style={{ fontSize: 13, color: '#444' }}>4.200+ profissionais já usaram · Sem cadastro</p>
+                <p style={{ fontSize: 13, color: '#a09c96' }}>4.200+ profissionais já usaram · Sem cadastro</p>
               </motion.div>
             </motion.div>
           </div>
@@ -316,10 +316,10 @@ export default function Home() {
               <h2 style={{ fontSize: 'clamp(24px, 4vw, 42px)', fontWeight: 700, marginBottom: 12, fontFamily: 'Sora, sans-serif', letterSpacing: '-0.02em' }}>
                 De selfie para headshot profissional
               </h2>
-              <p style={{ fontSize: 16, color: '#666' }}>Resultados reais gerados com Flux.1 AI</p>
+              <p style={{ fontSize: 16, color: '#a09c96' }}>Resultados reais gerados com Flux.1 AI</p>
             </motion.div>
 
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(300px, 1fr))', gap: 20 }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(min(300px, 100%), 1fr))', gap: 20 }}>
               {[
                 { label: 'Headshot Executivo', desc: 'LinkedIn e portfólio profissional' },
                 { label: 'Lifestyle Urbano', desc: 'Estilo natural e descontraído' },
@@ -343,7 +343,7 @@ export default function Home() {
                   </div>
                   <div style={{ borderTop: '1px solid rgba(255,255,255,0.06)', paddingTop: 12 }}>
                     <p style={{ fontFamily: 'Sora, sans-serif', fontWeight: 600, fontSize: 14, marginBottom: 3 }}>{ex.label}</p>
-                    <p style={{ fontSize: 12, color: '#555' }}>{ex.desc}</p>
+                    <p style={{ fontSize: 12, color: '#a09c96' }}>{ex.desc}</p>
                   </div>
                 </motion.div>
               ))}
@@ -361,7 +361,7 @@ export default function Home() {
                 background: '#141414',
                 border: '1px solid rgba(255,255,255,0.09)',
                 borderRadius: 24,
-                padding: 48,
+                padding: 'clamp(20px, 6vw, 48px)',
                 maxWidth: 680,
                 margin: '0 auto',
                 boxShadow: '0 0 80px rgba(212,168,67,0.05), 0 32px 80px rgba(0,0,0,0.4)',
@@ -371,7 +371,7 @@ export default function Home() {
                 <h2 style={{ fontFamily: 'Sora, sans-serif', fontSize: 30, fontWeight: 700, letterSpacing: '-0.02em', marginBottom: 8 }}>
                   Gere sua foto grátis agora
                 </h2>
-                <p style={{ fontSize: 14, color: '#555' }}>Preencha em 1 minuto · Sem cartão de crédito</p>
+                <p style={{ fontSize: 14, color: '#a09c96' }}>Preencha em 1 minuto · Sem cartão de crédito</p>
               </div>
 
               {/* Gênero */}
@@ -382,7 +382,7 @@ export default function Home() {
                     background: genero === g ? 'rgba(212,168,67,0.12)' : 'rgba(255,255,255,0.03)',
                     border: `1px solid ${genero === g ? 'rgba(212,168,67,0.4)' : 'rgba(255,255,255,0.07)'}`,
                     borderRadius: 10,
-                    color: genero === g ? '#d4a843' : '#555',
+                    color: genero === g ? '#d4a843' : '#a09c96',
                     fontFamily: 'Sora, sans-serif', fontSize: 14, fontWeight: 600,
                     cursor: 'pointer', transition: 'all .2s',
                   }}>
@@ -394,24 +394,24 @@ export default function Home() {
               {/* Label fotos */}
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12 }}>
                 <span style={{ fontSize: 14, fontWeight: 500, color: '#c8c4be' }}>3 fotos do rosto <span style={{ color: '#d4a843' }}>*</span></span>
-                <span style={{ fontSize: 12, color: '#555' }}>frente + perfil esquerdo + direito</span>
+                <span style={{ fontSize: 12, color: '#a09c96' }}>frente + perfil esquerdo + direito</span>
               </div>
 
               {/* Foto slots */}
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 12, marginBottom: 28 }}>
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 8, marginBottom: 28 }}>
                 {SLOTS.map(({ slot, emoji, label, desc }) => (
                   <div
                     key={slot}
                     className="foto-slot"
                     style={{
-                      position: 'relative', aspectRatio: '3/4',
+                      position: 'relative', minHeight: 190,
                       background: fotos[slot] ? 'transparent' : 'rgba(255,255,255,0.02)',
                       border: `1.5px dashed ${fotos[slot] ? 'rgba(212,168,67,0.5)' : 'rgba(255,255,255,0.1)'}`,
                       borderRadius: 12,
                       display: 'flex', flexDirection: 'column',
                       alignItems: 'center', justifyContent: 'center',
                       gap: 6, transition: 'all .2s',
-                      overflow: 'hidden', textAlign: 'center', padding: 12,
+                      overflow: 'hidden', textAlign: 'center', padding: 8,
                     }}
                   >
                     <input ref={refs[slot]} type="file" accept="image/*" style={{ display: 'none' }}
@@ -437,11 +437,11 @@ export default function Home() {
                       <>
                         <div style={{ fontSize: 22 }}>{emoji}</div>
                         <div style={{ fontSize: 11, fontWeight: 600, fontFamily: 'Sora, sans-serif', color: '#c8c4be' }}>{label}</div>
-                        <div style={{ fontSize: 10, color: '#555', lineHeight: 1.4, marginBottom: 4 }}>{desc}</div>
+                        <div style={{ fontSize: 10, color: '#a09c96', lineHeight: 1.4, marginBottom: 4 }}>{desc}</div>
                         {/* Botões de ação */}
                         <button
                           onClick={() => refs[slot].current?.click()}
-                          style={{ width: '100%', background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.08)', borderRadius: 8, padding: '6px 8px', color: '#c8c4be', fontSize: 11, fontFamily: 'Sora, sans-serif', fontWeight: 600, cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 5, transition: 'all .15s' }}
+                          style={{ width: '100%', background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.08)', borderRadius: 8, padding: '6px 4px', minHeight: 36, color: '#c8c4be', fontSize: 11, fontFamily: 'Sora, sans-serif', fontWeight: 600, cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 5, transition: 'all .15s' }}
                           onMouseEnter={e => { e.currentTarget.style.background = 'rgba(255,255,255,0.09)'; e.currentTarget.style.borderColor = 'rgba(255,255,255,0.15)'; }}
                           onMouseLeave={e => { e.currentTarget.style.background = 'rgba(255,255,255,0.05)'; e.currentTarget.style.borderColor = 'rgba(255,255,255,0.08)'; }}
                         >
@@ -449,7 +449,7 @@ export default function Home() {
                         </button>
                         <button
                           onClick={() => setCameraSlot(slot)}
-                          style={{ width: '100%', background: 'rgba(212,168,67,0.08)', border: '1px solid rgba(212,168,67,0.2)', borderRadius: 8, padding: '6px 8px', color: '#d4a843', fontSize: 11, fontFamily: 'Sora, sans-serif', fontWeight: 600, cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 5, transition: 'all .15s' }}
+                          style={{ width: '100%', background: 'rgba(212,168,67,0.08)', border: '1px solid rgba(212,168,67,0.2)', borderRadius: 8, padding: '6px 4px', minHeight: 36, color: '#d4a843', fontSize: 11, fontFamily: 'Sora, sans-serif', fontWeight: 600, cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 5, transition: 'all .15s' }}
                           onMouseEnter={e => { e.currentTarget.style.background = 'rgba(212,168,67,0.15)'; e.currentTarget.style.borderColor = 'rgba(212,168,67,0.35)'; }}
                           onMouseLeave={e => { e.currentTarget.style.background = 'rgba(212,168,67,0.08)'; e.currentTarget.style.borderColor = 'rgba(212,168,67,0.2)'; }}
                         >
@@ -463,19 +463,19 @@ export default function Home() {
 
               {/* Campos */}
               <div style={{ display: 'flex', flexDirection: 'column', gap: 14, marginBottom: 20 }}>
-                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 14 }}>
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(200px, 100%), 1fr))', gap: 14 }}>
                   <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
-                    <label style={{ fontSize: 13, color: '#666', fontFamily: 'Inter, sans-serif' }}>Nome completo <span style={{ color: '#d4a843' }}>*</span></label>
+                    <label style={{ fontSize: 13, color: '#a09c96', fontFamily: 'Inter, sans-serif' }}>Nome completo <span style={{ color: '#d4a843' }}>*</span></label>
                     <input type="text" placeholder="Seu nome" value={nome} onChange={e => setNome(e.target.value)} className="input-base" />
                   </div>
                   <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
-                    <label style={{ fontSize: 13, color: '#666', fontFamily: 'Inter, sans-serif' }}>Email <span style={{ color: '#d4a843' }}>*</span></label>
+                    <label style={{ fontSize: 13, color: '#a09c96', fontFamily: 'Inter, sans-serif' }}>Email <span style={{ color: '#d4a843' }}>*</span></label>
                     <input type="email" placeholder="para receber as fotos" value={email} onChange={e => setEmail(e.target.value)} className="input-base" />
                   </div>
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
-                  <label style={{ fontSize: 13, color: '#666', fontFamily: 'Inter, sans-serif' }}>
-                    WhatsApp <span style={{ fontSize: 11, color: '#444' }}>(opcional — para receber aviso)</span>
+                  <label style={{ fontSize: 13, color: '#a09c96', fontFamily: 'Inter, sans-serif' }}>
+                    WhatsApp <span style={{ fontSize: 11, color: '#a09c96' }}>(opcional — para receber aviso)</span>
                   </label>
                   <input type="tel" placeholder="(11) 99999-9999" value={whatsapp} onChange={e => setWhatsapp(e.target.value)} className="input-base" />
                 </div>
@@ -501,7 +501,7 @@ export default function Home() {
                 )}
               </button>
 
-              <p style={{ textAlign: 'center', fontSize: 12, color: '#444', marginTop: 16, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 5 }}>
+              <p style={{ textAlign: 'center', fontSize: 12, color: '#a09c96', marginTop: 16, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 5 }}>
                 <Shield size={11} color="#555" /> Suas fotos são usadas apenas para gerar as imagens e excluídas em 7 dias.
               </p>
             </motion.div>
@@ -516,7 +516,7 @@ export default function Home() {
               <h2 style={{ fontFamily: 'Sora, sans-serif', fontSize: 'clamp(24px, 4vw, 42px)', fontWeight: 700, marginBottom: 12, letterSpacing: '-0.02em' }}>
                 Como funciona
               </h2>
-              <p style={{ fontSize: 16, color: '#555' }}>4 passos simples, resultado profissional</p>
+              <p style={{ fontSize: 16, color: '#a09c96' }}>4 passos simples, resultado profissional</p>
             </motion.div>
 
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(220px, 1fr))', gap: 20 }}>
@@ -533,7 +533,7 @@ export default function Home() {
                     </div>
                   </div>
                   <h3 style={{ fontFamily: 'Sora, sans-serif', fontSize: 16, fontWeight: 700, marginBottom: 8, letterSpacing: '-0.01em' }}>{titulo}</h3>
-                  <p style={{ fontSize: 14, color: '#555', lineHeight: 1.65 }}>{desc}</p>
+                  <p style={{ fontSize: 14, color: '#a09c96', lineHeight: 1.65 }}>{desc}</p>
                 </motion.div>
               ))}
             </div>
@@ -548,10 +548,10 @@ export default function Home() {
               <h2 style={{ fontFamily: 'Sora, sans-serif', fontSize: 'clamp(24px, 4vw, 42px)', fontWeight: 700, marginBottom: 12, letterSpacing: '-0.02em' }}>
                 O que nossos clientes dizem
               </h2>
-              <p style={{ fontSize: 16, color: '#555' }}>Mais de 4.200 profissionais satisfeitos</p>
+              <p style={{ fontSize: 16, color: '#a09c96' }}>Mais de 4.200 profissionais satisfeitos</p>
             </motion.div>
 
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))', gap: 20 }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(min(280px, 100%), 1fr))', gap: 20 }}>
               {DEPOIMENTOS.map((d, i) => (
                 <motion.div key={i}
                   initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}
@@ -568,7 +568,7 @@ export default function Home() {
                     </div>
                     <div>
                       <div style={{ fontSize: 14, fontWeight: 600, fontFamily: 'Sora, sans-serif' }}>{d.nome}</div>
-                      <div style={{ fontSize: 12, color: '#555' }}>{d.cargo}</div>
+                      <div style={{ fontSize: 12, color: '#a09c96' }}>{d.cargo}</div>
                     </div>
                   </div>
                 </motion.div>
@@ -584,7 +584,7 @@ export default function Home() {
               <h2 style={{ fontFamily: 'Sora, sans-serif', fontSize: 'clamp(28px, 4vw, 52px)', fontWeight: 800, marginBottom: 16, letterSpacing: '-0.03em', lineHeight: 1.1 }}>
                 Pronto para sua melhor<br />foto profissional?
               </h2>
-              <p style={{ fontSize: 17, color: '#555', marginBottom: 36 }}>1 foto grátis. Sem cartão de crédito. Resultado em minutos.</p>
+              <p style={{ fontSize: 17, color: '#a09c96', marginBottom: 36 }}>1 foto grátis. Sem cartão de crédito. Resultado em minutos.</p>
               <a href="#gerar" className="btn btn-gold" style={{ padding: '18px 44px', fontSize: 16 }}>
                 Começar agora — é grátis <Sparkles size={15} />
               </a>
@@ -598,7 +598,7 @@ export default function Home() {
         <div style={{ fontFamily: 'Sora, sans-serif', fontSize: 18, fontWeight: 800, color: '#d4a843', marginBottom: 10, letterSpacing: '-0.02em' }}>
           FotoIA <span style={{ opacity: 0.4, fontSize: 13 }}>✦</span>
         </div>
-        <p style={{ fontSize: 13, color: '#3a3a3a' }}>
+        <p style={{ fontSize: 13, color: '#a09c96' }}>
           © {new Date().getFullYear()} FotoIA · Fotos geradas com Flux.1 AI · Suas fotos são excluídas em 7 dias
         </p>
       </footer>

@@ -138,7 +138,7 @@ a { color: inherit; }
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
   padding: 13px 16px;
-  font-size: 15px;
+  font-size: 16px;
   color: var(--white);
   font-family: 'Inter', sans-serif;
   transition: border-color 0.2s;
@@ -146,8 +146,10 @@ a { color: inherit; }
   outline: none;
 }
 .input-base:focus { border-color: var(--gold-border); }
-.input-base::placeholder { color: var(--gray-3); }
+.input-base::placeholder { color: var(--gray); }
 
 @media (max-width: 640px) {
   .btn-gold { padding: 14px 28px; font-size: 14px; }
+  .btn { max-width: 100%; white-space: normal; }
+  .nav-link { display: none; }
 }
